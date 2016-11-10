@@ -1,1 +1,1 @@
-Welcome to the sm-zombiereloaded-3 wiki!
+# [Server List](https://github.com/JMorell/sm-zombiereloaded-3/wiki/Servers-with-this-version)
